@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**TMSTUDIOLK/TMSTUDIOLK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# TM STUDIO
 
-Here are some ideas to get you started:
+### Technology, Creativity & Ideas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi! Welcome to TM STUDIO.
+
+I'm the person behind TM STUDIO. I enjoy building digital things, exploring new technologies, and turning ideas into useful products.
+
+TM STUDIO is my space to work on software, apps, websites, and creative digital projects. I'm still learning, experimenting, and improving with every project.
+
+### What I'm interested in
+
+- Web development
+- Mobile app development
+- UI/UX and graphic design
+- Artificial intelligence
+- Video editing and digital media
+- Building useful digital products
+
+### What I'm working towards
+
+My goal is to build practical applications and digital solutions that solve real problems. I believe good technology should be useful, simple, and accessible.
+
+### A little about my work
+
+I enjoy learning by building. Some projects may start as small experiments, but each one gives me an opportunity to learn something new and improve my skills.
+
+### Find me online
+
+- GitHub: https://github.com/TMSTUDIOLK
+- Facebook: Add your Facebook page link
+- Instagram: Add your Instagram profile link
+
+---
+
+Thanks for visiting TM STUDIO!
+
+*Learning, building, and improving — one project at a time.*
+
+© 2026 TM STUDIO
+
