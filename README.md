@@ -35,8 +35,8 @@ I enjoy learning by building. Some projects may start as small experiments, but 
 ### Find me online
 
 - GitHub: https://github.com/TMSTUDIOLK
-- Facebook: Add your Facebook page link
-- Instagram: Add your Instagram profile link
+- Facebook: https://www.facebook.com/share/1A9XWqmDm8/
+- Instagram: https://www.instagram.com/dev.tharusha?lqvp=MTBhcjF0ZDlzemho
 
 ---
 
