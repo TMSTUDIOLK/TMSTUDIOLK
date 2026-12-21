@@ -1,4 +1,10 @@
+<p align="center">
+  <img src="TM_STUDIO_minimal.png"
+       width="100%"
+       alt="TM STUDIO">
+</p>
 
+---
 # TM STUDIO
 
 ### Technology, Creativity & Ideas.
